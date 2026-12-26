@@ -1,7 +1,6 @@
 # AGPL-3.0 License. Copyright © 2026 Ellen Red
 
 
-
 from decimal import Decimal, InvalidOperation
 
 MAX_BTC = Decimal("21000000")
