@@ -11,19 +11,14 @@ It allows you to:
 3. Check Bitcoin balances and transaction details — your own block explorer
 4. Send and check messages — your own messaging service
 
-Current App Limitations:
-• Bitcoin Testnet 4 only
-
-• Generates Bitcoin Taproot (Bech32m) addresses and corresponding public/private keys only
-
-• Sends Bitcoin only between Taproot (Bech32m) addresses
-
-• Displays transaction details for only the 30 most recent transactions
-
-• Displays message details for only the 30 most recent messages from the last 48 hours
-
-• Robust security measures are not yet implemented
-
 This is a proof of concept. Optimization, integration, and production-grade security features are not yet in place.
+
+Current App Limitations:
+1. Bitcoin Testnet 4 only
+2. Generates Bitcoin Taproot (Bech32m) addresses and corresponding public/private keys only
+3. Sends Bitcoin only between Taproot (Bech32m) addresses
+4. Displays transaction details for only the 30 most recent transactions
+5. Displays message details for only the 30 most recent messages from the last 48 hours
+6. Robust security measures are not yet implemented
 
 Contact me at novelATellenrapps.com if you are interested in customization, integration, optimization, or security upgrades.
