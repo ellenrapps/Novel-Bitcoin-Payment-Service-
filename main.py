@@ -875,7 +875,7 @@ class Home():
 
     def clear_and_reset_boxes(self):
         self.reset_for_send_success()
-        self.send_message_ent.insert(0, self.sender_message_text)
+        self.display_send_result("")
         
     def display_send_result(self, text):
             self.send_textbox.config(state="normal")
