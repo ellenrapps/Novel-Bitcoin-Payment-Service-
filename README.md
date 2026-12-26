@@ -1,17 +1,23 @@
+December 26, 2026
 
-https://github.com/user-attachments/assets/29b4a131-85d5-4b50-893a-4e138a9d1c3e
+Status: Code Complete
 
-Note on Security: I will not be releasing/selling dedicated hardware for this app. However, I will be releasing the full source code soon. Users are responsible for acquiring their own external hardware. "Hardware" in this context refers to any offline, non-wireless device that is widely available on the market, trusted, and verified by the user.
+Novel Bitcoin Payment Service is your own self-hosted Bitcoin payment service.
 
-Novel Bitcoin Payment Service puts true financial sovereignty back in your hands. Run your own Bitcoin payment infrastructure without relying on centralized intermediaries.
+It allows you to:
+1. Create a Bitcoin address with its public and private keys — your own bank
+2. Pay in Bitcoin — your own bank
+3. Check Bitcoin balances and transaction details — your own block explorer
+4. Send and check messages — your own messaging service
 
-Native Node Support: Connect directly to your local Bitcoin node for ultimate privacy.
+Current App Limitations:
+• Bitcoin Testnet 4 only
+• Generates Bitcoin Taproot (Bech32m) addresses and corresponding public/private keys only
+• Sends Bitcoin only between Taproot (Bech32m) addresses
+• Displays transaction details for only the 30 most recent transactions
+• Displays message details for only the 30 most recent messages from the last 48 hours
+• Robust security measures are not yet implemented
 
-True Self-Custody: Generate addresses and maintain full ownership of both public and private keys – embodying the principle: "Not your keys, not your coins."
+This is a proof of concept. Optimization, integration, and production-grade security features are not yet in place.
 
-Self-Hosted Bitcoin Block Explorer: Monitor balances and transaction history locally.
-
-Platform & Script Compatibility: Built specifically for Linux platforms with initial support for Bitcoin Testnet4 Taproot Key Path addresses.
-
-Project Status: Under Active Development. 
-
+Contact me at novelATellenrapps.com if you are interested in customization, integration, optimization, or security upgrades.
