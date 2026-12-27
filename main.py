@@ -11,7 +11,6 @@ import rpc_calls
 import cleaner
 from decimal import Decimal
 
-
 class Home():
     def __init__(self, root):
         self.root = root
