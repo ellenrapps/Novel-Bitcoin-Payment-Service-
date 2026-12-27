@@ -1,4 +1,4 @@
-# AGPL-3.0 License. Copyright © 2026 Ellen Red
+# Copyright © 2026 Ellen Red. All rights reserved.
 
 
 import json
