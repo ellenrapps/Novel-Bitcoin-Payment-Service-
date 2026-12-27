@@ -10,7 +10,7 @@ It allows you to:
 3. Check Bitcoin balances and transaction details — your own block explorer
 4. Send and check messages — your own messaging service
 
-This is a proof of concept. Optimization, integration, and production-grade security features are not yet in place.
+This is a proof of concept. 
 
 Current App Limitations:
 1. Bitcoin Testnet 4 only
