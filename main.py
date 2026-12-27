@@ -257,7 +257,7 @@ class Home():
         self.send_message_ent.pack(side=tk.LEFT, pady=(0, 1), fill=tk.BOTH)
         self.send_message_ent.bind("<FocusIn>", self.message_focus_in)
         self.send_message_ent.bind("<FocusOut>", self.message_focus_out) 
-        self.miner_fee_map = {"Low: 2000 Sats": 0.00002000, " Medium: 4000 Sats": 0.00004000, "High: 90000 Sats":  0.00090000}
+        self.miner_fee_map = {"Low: 2000 Sats": 0.00002000, " Medium: 4000 Sats": 0.00004000, "High: 200000 Sats":  0.00200000}
         self.miner_fee_var = tk.StringVar(value="  Miner's Fee")
         self.miner_fee_menu = tk.OptionMenu(self.send_process_frame, self.miner_fee_var, *self.miner_fee_map.keys())
         self.miner_fee_menu.config(font=("Arial", 9), bd=2.5, bg="white",relief=tk.RIDGE, width=14)
@@ -981,7 +981,7 @@ class Home():
                 else:
                     amount_result = "Amount validated successfully.\n\n"
             except Exception:
-                amount_result = "Amount validation error: cannot convert to number.\n\n"
+                amount_result = "Amount validation error: Enter a valid amount (e.g. 0.12345678).\n\n"
                 has_error = True
         else:
             amount_result = (
