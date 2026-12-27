@@ -11,7 +11,6 @@ from datetime import datetime
 import hashlib
 import atexit
 
-
 def call_rpc(
     host: str,
     port: int,
