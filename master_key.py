@@ -9,7 +9,6 @@ import andrea
 import ecc
 import core
 
-
 def gen_orig_pri():
     while True:
         orig_pri = int.from_bytes(os.urandom(32), 'big')
