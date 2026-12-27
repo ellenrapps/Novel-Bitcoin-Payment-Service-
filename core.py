@@ -1,5 +1,4 @@
-#Reference: https://github.com/bitcoin/bips/blob/master/bip-0340/reference.py
-
+# Reference: https://github.com/bitcoin/bips/blob/master/bip-0340/reference.py
 
 import hashlib
 from typing import Tuple, Optional
