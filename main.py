@@ -1,6 +1,5 @@
 # Copyright © 2026 Ellen Red. All rights reserved.
 
-
 import tkinter as tk
 from tkinter import scrolledtext
 import threading
