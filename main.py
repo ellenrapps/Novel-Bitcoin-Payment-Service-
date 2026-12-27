@@ -224,7 +224,7 @@ class Home():
         self.send_frame.pack(side="top", pady=5)
        
         # Send Label
-        self.send_label = tk.Label(self.send_frame, bg="#414850", fg="white", text="S e n d   B i t c o i n", font=("Segoe", 12, "bold"))
+        self.send_label = tk.Label(self.send_frame, bg="#414850", fg="white", text="Send Bitcoin/Send Message", font=("Segoe", 12, "bold"))
         self.send_label.pack(side="left") 
         
         # Send Login
