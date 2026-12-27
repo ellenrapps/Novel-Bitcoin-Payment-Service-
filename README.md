@@ -18,6 +18,7 @@ Current App Limitations:
 3. Sends Bitcoin only between Taproot (Bech32m) addresses
 4. Displays transaction details for only the 30 most recent transactions
 5. Displays message details for only the 30 most recent messages from the last 48 hours
-6. Robust security measures are not yet implemented
+6. Production-grade security features are not yet in place
+7. Linux platforms only
 
 Contact me at novelATellenrapps.com if you are interested in customization, integration, optimization, or security upgrades.
