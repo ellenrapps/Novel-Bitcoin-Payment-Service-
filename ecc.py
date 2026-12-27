@@ -1,8 +1,6 @@
 # Copyright © 2026 Ellen Red. All rights reserved.
 
-
 from dataclasses import dataclass
-
 
 @dataclass
 class Secp256k1Constants:
