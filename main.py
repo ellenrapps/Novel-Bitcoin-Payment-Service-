@@ -1010,7 +1010,7 @@ class Home():
 
         # Miner fee
         chosen_miner_fee = self.miner_fee_var.get()
-        if chosen_miner_fee == "  Miner's Fee"
+        if chosen_miner_fee == "  Miner's Fee":
             self.display_send_result("Error: Choose a miner fee option from the Miner's Fee menu.\n")
             return
         
