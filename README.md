@@ -1,7 +1,4 @@
-
-https://github.com/user-attachments/assets/340f08d7-45e2-46e1-b8b5-cdb0c087a6a1
-Uploading Novel.Bitcoin.Payment.Service.December.2026.Update.mp4…
-
+https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab
 
 Status: Code Complete
 
