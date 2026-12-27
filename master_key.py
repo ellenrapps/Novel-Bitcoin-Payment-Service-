@@ -1,6 +1,5 @@
 # Copyright © 2026 Ellen Red. All rights reserved.
 
-
 import os
 import binascii
 from hashlib import sha256
