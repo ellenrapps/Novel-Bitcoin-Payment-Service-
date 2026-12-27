@@ -1009,6 +1009,11 @@ class Home():
                 op_return_message = None
 
         # Miner fee
+        chosen_miner_fee = self.miner_fee_var.get()
+        if chosen_miner_fee == "  Miner's Fee"
+            self.display_send_result("Error: Choose a miner fee option from the Miner's Fee menu.\n")
+            return
+        
         chosen_miner_fee = self.get_miner_fee()
         if not isinstance(chosen_miner_fee, Decimal):
             try:
