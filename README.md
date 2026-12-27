@@ -5,8 +5,8 @@ Status: Code Complete
 Novel Bitcoin Payment Service is your own self-hosted Bitcoin payment service.
 
 It allows you to:
-1. Create a Bitcoin address with its public and private keys — your own bank
-2. Pay in Bitcoin — your own bank
+1. Create a Bitcoin address with its public and private keys — your very own Bitcoin payment service
+2. Pay in Bitcoin — your very own Bitcoin payment service
 3. Check Bitcoin balances and transaction details — your own block explorer
 4. Send and check messages — your own messaging service
 
