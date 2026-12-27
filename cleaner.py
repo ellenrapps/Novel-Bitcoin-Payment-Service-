@@ -1,6 +1,5 @@
 # Copyright © 2026 Ellen Red. All rights reserved.
 
-
 from decimal import Decimal, InvalidOperation
 
 MAX_BTC = Decimal("21000000")
