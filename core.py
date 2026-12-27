@@ -5,9 +5,7 @@ from typing import Tuple, Optional
 from binascii import unhexlify
 import ecc
 
-
 Point = Tuple[int, int]
-
 
 def is_infinite(P: Optional[Point]) -> bool:
     return P is None
