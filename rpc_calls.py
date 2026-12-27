@@ -1,6 +1,5 @@
 # Copyright © 2026 Ellen Red. All rights reserved.
 
-
 import json
 import urllib.request
 import urllib.error
