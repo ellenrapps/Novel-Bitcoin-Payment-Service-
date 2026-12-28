@@ -1,24 +1,18 @@
-https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab
+Novel Bitcoin Payment Service aims to be your very own payment service, attaining the goal of a Peer-to-Peer Electronic Cash System as envisioned by Satoshi Nakamoto.
 
-Status: Code Complete
+In the Bitcoin white paper written by Satoshi, the Peer-to-Peer Electronic Cash System is described as allowing online payments to be sent directly from one party to another without going through a financial institution.
 
-Novel Bitcoin Payment Service is your own self-hosted Bitcoin payment service.
+This payment service does not aim to be a financial institution. Rather, this payment service aims to be a means for everyday users to send Bitcoin, without an intermediary financial institution.
 
-It allows you to:
-1. Create a Bitcoin address with its public and private keys — your very own Bitcoin payment service
-2. Pay in Bitcoin — your very own Bitcoin payment service
-3. Check Bitcoin balances and transaction details — your own block explorer
-4. Send and check messages — your own messaging service
+Specifically, Novel Bitcoin Payment Service allows everyday users to:
+1. Create Bitcoin address with its public and private keys, giving true meaning to "Not your keys, not your coins."
+2. Receive Bitcoin
+3. Send Bitcoin
+4. Check Bitcoin address balance and transaction details using a built-in block explorer
+5. Send and check messages regarding received and sent Bitcoin using a built-in messaging system
 
-This is a proof of concept. 
-
-Current App Limitations:
-1. Bitcoin Testnet 4 only
-2. Generates Bitcoin Taproot (Bech32m) addresses and corresponding public/private keys only
-3. Sends Bitcoin only between Taproot (Bech32m) addresses
-4. Displays transaction details for only the 30 most recent transactions
-5. Displays message details for only the 30 most recent messages from the last 48 hours
-6. Production-grade security features are not yet in place
-7. Linux platforms only
+This is a proof of concept. Status: Code Complete
 
 Contact me at novelATellenrapps.com if you are interested in customization, integration, optimization, or security upgrades.
+
+https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab
