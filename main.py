@@ -1275,11 +1275,11 @@ class Home():
                     self.send_endsteps_btn.config(state="disabled")
 
                 else:
-                    self.display_send_result("Sending error. Try again later and click the 'Final Check' button.\n")
+                    self.display_send_result("Sending error. Click the 'Final Check' button and enter the correct private key.\n")
                     self.send_endsteps_btn.config(state="normal")
 
         except Exception as e:
-            self.display_send_result(f"Sending error. Try again later and click the 'Final Check' button.")
+            self.display_send_result(f"Sending error. Click the 'Final Check' button and enter the correct private key.")
             self.send_endsteps_btn.config(state="normal")
 
 
