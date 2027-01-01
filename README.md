@@ -1,4 +1,4 @@
-<table><tr><td width="600px">https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab</td></tr></table>
+<table><tr><td width="750px">https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab</td></tr></table>
 
 Novel Bitcoin Payment Service aims to be your very own payment service, attaining the goal of a Peer-to-Peer Electronic Cash System as envisioned by Satoshi Nakamoto.
 
