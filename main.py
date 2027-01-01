@@ -1,4 +1,4 @@
-# Copyright © 2026 Ellen Red. All rights reserved.
+# Copyright © 2027 Ellen Red. All rights reserved.
 
 import tkinter as tk
 from tkinter import scrolledtext
@@ -41,7 +41,7 @@ class Home():
         ##############
         # Main Widgets
         ##############
-        root.title("Novel Bitcoin Payment Service – Testnet © 2026 Ellen Red")
+        root.title("Novel Bitcoin Payment Service – Testnet © 2027 Ellen Red")
         root.resizable(False, False)    
         root.config(bg="#414850")
         self.main_win_screen_width = root.winfo_screenwidth()
