@@ -12,3 +12,13 @@ Specifically, Novel Bitcoin Payment Service allows everyday users to:
 5. Send and check messages regarding received and sent Bitcoin using a built-in messaging system
 
 This is a proof of concept. Status: Code Complete
+
+<table>
+  <tr>
+    <td width="400px">
+
+https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab
+
+    </td>
+  </tr>
+</table>
