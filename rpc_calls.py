@@ -1,4 +1,4 @@
-# Copyright © 2026 Ellen Red. All rights reserved.
+# Copyright © 2027 Ellen Red. All rights reserved.
 
 import json
 import urllib.request
