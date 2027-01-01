@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="400px">
+    <td width="500px">
 
 https://github.com/user-attachments/assets/0a2015fe-d6aa-4c3e-a3b2-06632ab5e2ab
 
